@@ -1,12 +1,12 @@
 {
-  "version": "0.3.37",
+  "version": "0.3.38",
   "description": "Command-line client for the Syns coordinated multi-agent development platform.",
   "homepage": "https://github.com/synsdev/syns-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/synsdev/syns-cli/releases/download/v0.3.37/syns-x86_64-pc-windows-msvc.zip",
-      "hash": "bbf0c784652167f8887bf4e080e92536bc51d27b8273d04d456ce26a087c0dbf"
+      "url": "https://github.com/synsdev/syns-cli/releases/download/v0.3.38/syns-x86_64-pc-windows-msvc.zip",
+      "hash": "4a732eded87d72ec837bc647579307ec1cec79badfc86f8ab7adb77e995b240c"
     }
   },
   "bin": "syns.exe",
